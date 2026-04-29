@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles - Innovación Deportiva</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --dark-gray: #364041;
+            --accent-blue: #0d6efd;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* --- 1. DISEÑO DEL LOGO (CSS) --- */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: var(--dark-gray);
+            color: white;
+        }
+        .logo-badge {
+            background: var(--accent-blue);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            border-radius: 10px;
+            transform: rotate(-5deg);
+            border: 2px solid white;
+            margin-right: 15px;
+        }
+
+        /* --- 2. IMAGEN CON BORDES Y ESTILOS --- */
+        .img-innovacion {
+            border: 15px solid white;
+            border-bottom-width: 50px; /* Estilo tipo Polaroid o Etiqueta */
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        .img-innovacion:hover {
+            transform: scale(1.02);
+        }
+
+        /* --- 3. CONTENEDOR DE VIDEO --- */
+        .video-section {
+            background: var(--dark-gray);
+            padding: 50px 0;
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+
+        .footer-simple {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="logo-container">
+        <div class="container d-flex align-items-center">
+            <div class="logo-badge">ID</div>
+            <h2 class="m-0 h4">INNOVACIÓN DEPORTIVA</h2>
+            <a href="index.html" class="btn btn-outline-light btn-sm ms-auto">Volver al inicio</a>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center mb-4 mb-md-0">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=600" 
+                     alt="Innovación Tecnológica" 
+                     class="img-fluid img-innovacion">
+                <p class="mt-2 text-muted small"><em>Tecnología de alto rendimiento 2026</em></p>
+            </div>
+
+            <div class="col-md-7">
+                <span class="badge bg-primary mb-2">CONOCE MÁS</span>
+                <h1 class="fw-bold">¿Qué es la Innovación Deportiva?</h1>
+                <p class="lead text-secondary">
+                    Es la aplicación de ciencia avanzada para superar los límites del potencial humano.
+                </p>
+                <p>
+                    En nuestro centro, la <strong>Innovación Deportiva</strong> no es solo una palabra; es un proceso donde combinamos la biomecánica, el análisis de datos y materiales aeroespaciales para crear equipo que reduce el riesgo de lesiones y maximiza la velocidad. 
+                </p>
+                <p>
+                    Desde textiles que regulan la temperatura corporal automáticamente hasta calzado con retorno de energía mediante fibra de carbono, estamos comprometidos con llevar tu entrenamiento al siguiente nivel tecnológico.
+                </p>
+            </div>
+        </div>
+
+        <div class="video-section text-center text-white">
+            <div class="container">
+                <h3 class="mb-4">Tecnología en Acción: Laboratorios Secretos</h3>
+                <p class="mb-4 text-light">Mira cómo se prueban los productos del futuro con sensores de movimiento y ciencia de datos.</p>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="ratio ratio-16x9 shadow-lg" style="border: 5px solid #444; border-radius: 10px; overflow: hidden;">
+                            <iframe 
+                                src="https://www.youtube.com/embed/bX-BF1QlQgY" 
+                                title="Inside Nike's secretive sports Research Lab" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-simple">
+        <p>Derechos reservados - KEVIN ALEJANDRO MANCIA AMAYA 3-2 SOFTWARE.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

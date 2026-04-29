@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovación Deportiva</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        header {
+            background-color: rgb(54, 64, 65);
+            color: white;
+            text-align: center;
+            padding: 100px 25px;
+        }
+
+        header p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .btn-custom-subscribe {
+            background-color: #000;
+            color: white;
+            border: none;
+        }
+
+        .btn-custom-subscribe:hover {
+            background-color: #333;
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+
+        .bg-gray {
+            background-color: #DCDCDC;
+        }
+
+        /* PRODUCTOS */
+        .productos-section {
+            text-align: center;
+        }
+
+        .productos-section img {
+            width: 100%;
+            max-width: 180px;
+            margin: 0 auto;
+            display: block;
+        }
+
+        /* TIENDA */
+        .tienda-section {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        .tienda-img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        h2, h3 {
+            font-weight: bold;
+        }
+
+        .producto {
+            margin-bottom: 30px;
+        }
+
+        /* EQUIPO DE TRABAJO */
+        .team-section {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .team-member p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .team-member h5 {
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .team-member span {
+            display: block;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="display-4">Innovación Deportiva</h1>
+            <p class="lead mt-3">
+                Encuentra el mejor calzado, ropa y equipo deportivo de alta calidad para potenciar tu rendimiento.
+            </p>
+
+            <form class="d-flex justify-content-center mt-4">
+                <input class="form-control me-2" type="email" placeholder="Dirección de Correo" style="max-width: 300px;">
+                <button type="submit" class="btn btn-custom-subscribe">Suscribirse</button>
+            </form>
+        </div>
+    </header>
+
+    <section class="container-fluid bg-gray">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h2>Acerca de nuestra compañía</h2>
+                <p>Somos una empresa que ofrece lo mejor en ropa, calzado y equipo deportivo.</p>
+                
+                <a href="index2.html" class="btn btn-primary">Más información</a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <img src="acerca.png" class="img-fluid rounded shadow" alt="Acerca de">
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid bg-gray">
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="valores.png" class="img-fluid rounded shadow" alt="Valores">
+            </div>
+
+            <div class="col-md-8">
+                <h2>Nuestros Valores</h2>
+                <h3>MISIÓN</h3>
+                <p>Satisfacer las necesidades de nuestros clientes.</p>
+                <h3>VISIÓN</h3>
+                <p>Ser líderes en productos deportivos.</p>
+                <h3>VALORES</h3>
+                <p>Compromiso, Honestidad, Innovación y Respeto</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="productos-section container-fluid">
+        <h2>Nuestros Productos</h2>
+        <p class="mx-auto" style="max-width: 400px;">Lo que ofrecemos</p>
+
+        <div class="row mt-4">
+            <div class="col-md-4 producto">
+                <img src="imagen1.png" alt="Calzado">
+                <h5>Calzado Deportivo</h5>
+                <p>Zapatillas cómodas y resistentes.</p>
+            </div>
+
+            <div class="col-md-4 producto">
+                <img src="imagen2.png" alt="Ropa">
+                <h5>Ropa Deportiva</h5>
+                <p>Comodidad y estilo para entrenar.</p>
+            </div>
+
+            <div class="col-md-4 producto">
+                <img src="imagen3.png" alt="Equipo">
+                <h5>Equipo Deportivo</h5>
+                <p>Accesorios para mejorar tu rendimiento.</p>
+            </div>
+        </div>
+
+        <div class="row mt-4 justify-content-center">
+            <div class="col-md-4 producto">
+                <img src="imagen4.png" alt="Accesorios">
+                <h5>Accesorios</h5>
+                <p>Complementos deportivos esenciales.</p>
+            </div>
+
+            <div class="col-md-4 producto">
+                <img src="imagen5.png" alt="Entrenamiento">
+                <h5>Entrenamiento</h5>
+                <p>Equipos para mejorar tu rendimiento.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="tienda-section container-fluid">
+        <h2>Tienda</h2>
+        <p class="mx-auto" style="max-width: 500px;">
+            Encuentra nuestras tiendas físicas y visita la sucursal más cercana.
+        </p>
+
+        <h3 class="mt-4">Nuestras sucursales</h3>
+
+        <div class="row mt-4 justify-content-center">
+            <div class="col-md-3">
+                <img src="tienda_a.jpg" class="tienda-img" alt="Sucursal Centro">
+                <h5>Sucursal Centro</h5>
+                <p>San Salvador</p>
+            </div>
+            <div class="col-md-3">
+                <img src="tienda_b.jpg" class="tienda-img" alt="Sucursal Norte">
+                <h5>Sucursal Norte</h5>
+                <p>Santa Tecla</p>
+            </div>
+            <div class="col-md-3">
+                <img src="tienda_c.jpg" class="tienda-img" alt="Sucursal Sur">
+                <h5>Sucursal Sur</h5>
+                <p>Soyapango</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section container">
+        <h2 class="mb-1">Equipo de trabajo</h2>
+        <p class="mb-5">Asistencia inmediata y personalizada</p>
+
+        <div class="row">
+            <div class="col-md-3 team-member">
+                <img src="ser1.png" alt="Juan Escobar" class="img-fluid">
+                <p>Asignación de posiciones, coordinar y analizar las funciones administrativas</p>
+                <h5>Juan Escobar</h5>
+                <span>Gerente general</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser2.png" alt="Adriana Fuentes" class="img-fluid">
+                <p>Optimizar los resultados de las ventas de la organización.</p>
+                <h5>Adriana Fuentes</h5>
+                <span>Ejecutiva de ventas</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser3.png" alt="Pedro Arana" class="img-fluid">
+                <p>Gestionar, planificar y controlar las finanzas de la organización.</p>
+                <h5>Pedro Arana</h5>
+                <span>Gerente financiero</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser4.png" alt="Vicky Figueroa" class="img-fluid">
+                <p>Planear, coordinar y supervisar las actividades profesionales.</p>
+                <h5>Vicky Figueroa</h5>
+                <span>Gerente de recursos humanos</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="mb-0">Derechos reservados - KEVIN ALEJANDRO MANCIA AMAYA 3-2 SOFTWARE.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
